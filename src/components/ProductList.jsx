@@ -8,7 +8,8 @@ function ProductList() {
   ];
 
   return (
-    <div>
+    <section aria-label="Products">
+      <h2>Products</h2>
       {products.map((product) => (
         <Product
           key={product.id}
@@ -16,7 +17,7 @@ function ProductList() {
           price={product.price}
         />
       ))}
-    </div>
+    </section>
   );
 }
 

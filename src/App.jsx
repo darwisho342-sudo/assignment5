@@ -6,7 +6,7 @@ function App() {
   const [name, setName] = useState("");
 
   function toggleProducts() {
-    setShowProducts(!showProducts);
+    setShowProducts((visible) => !visible);
   }
 
   return (

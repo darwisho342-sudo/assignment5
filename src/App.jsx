@@ -10,14 +10,14 @@ function App() {
   }
 
   return (
-    <div style={{ padding: "20px" }}>
+    <main style={{ maxWidth: "640px", margin: "0 auto", padding: "20px" }}>
       <h1>React Product Dashboard</h1>
 
-      <button onClick={toggleProducts}>
+      <button type="button" aria-expanded={showProducts} onClick={toggleProducts}>
         {showProducts ? "Hide Products" : "Show Products"}
       </button>
 
-      <br /><br />
+
 
       <label htmlFor="name">Your name</label>
       <input
@@ -31,9 +31,10 @@ function App() {
       <p>Hello, {name}</p>
 
       {showProducts && <ProductList />}
-    </div>
+    </main>
   );
 }
 
 export default App;
+
 

@@ -19,7 +19,9 @@ function App() {
 
       <br /><br />
 
+      <label htmlFor="name">Your name</label>
       <input
+        id="name"
         type="text"
         placeholder="Enter your name"
         value={name}
@@ -34,3 +36,4 @@ function App() {
 }
 
 export default App;
+
